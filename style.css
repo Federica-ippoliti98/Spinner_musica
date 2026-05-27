@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    font-family: "Playwrite GB J", cursive;
+}
+
+.rotondo{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 50%;
+    
+}
+
+
+
+#startBtn{
+
+    background-color: #008cff;
+    border-color: #008cff;
+    border-radius: 20px;
+}
+
+#startBtn:hover{
+
+    background-color: #0068df;
+    border-color: #0068df;
+    
+}
+
+
+#stopBtn{
+
+    background-color: #ff0080;
+    border-color: #ff0080;
+    border-radius: 20px;
+}
+
+
+#stopBtn:hover{
+
+    background-color: #9c004e;
+    border-color: #9c004e;
+    
+}
+
+
+
+#songSelect{
+
+    border-radius: 20px;
+}
+
+
+/* rotazione immagine */
+
+.rotate{
+    animation: spin 3s linear infinite;
+}
+@keyframes spin{
+from{transform: rotate(0deg);} /*0gradi*/
+to{transform: rotate(360deg);} /*360gradi*/
+}
